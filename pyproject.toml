@@ -75,7 +75,7 @@ docs = [
 	"sphinx-copybutton",
 	"furo",
 	"sphinx-rtd-theme",
-	"sphinx_click==6.2.0",
+	"sphinx_click==6.3.0",
 ]
 
 [build-system]
